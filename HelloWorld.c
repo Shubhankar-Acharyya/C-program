@@ -2,12 +2,19 @@
 
 int main(){
     
-    int age;
-    
-    printf("Enter your age: ");
-    scanf("%d",&age);
+    int a,b;
 
-    printf("%d",age);
+    printf("Enter a: ");
+    scanf("%d",&a);
 
+    printf("Enter b: ");
+    scanf("%d",&b);
+
+    int sum = a+b;
+    printf("Your sum is: %d",sum);
+    /*
+    same as 
+    printf("Your sum is: %d",a+b);
+    */
     return 0;
 }
